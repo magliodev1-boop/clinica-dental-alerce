@@ -1,0 +1,437 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Clínica Dental Alerce</title>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+input::placeholder{color:#526B7B;opacity:1}
+a{color:#0E2A3B;text-decoration:none}a:hover{color:#0B6B67}
+@keyframes da-float{0%,100%{transform:translateY(0)}50%{transform:translateY(-14px)}}
+@keyframes da-twinkle{0%,100%{transform:scale(.3);opacity:.2}50%{transform:scale(1);opacity:1}}
+@keyframes da-spin{to{transform:rotate(360deg)}}
+@keyframes da-bubble{0%{transform:translateY(0);opacity:0}20%{opacity:.9}100%{transform:translateY(-190px);opacity:0}}
+@keyframes da-shine{0%,60%{transform:translateX(-120px);opacity:0}70%{opacity:.9}100%{transform:translateX(160px);opacity:0}}
+.da-btn{transition:transform .15s ease,box-shadow .15s ease}.da-btn:hover{transform:translateY(-2px);box-shadow:0 12px 24px -12px rgba(14,42,59,.5)}
+.da-card{transition:transform .18s ease,box-shadow .18s ease,border-color .18s ease}.da-card:hover{transform:translateY(-6px);box-shadow:0 24px 40px -24px rgba(14,42,59,.45);border-color:#0B7A75}
+.da-q:hover{background:#EAF4F4}
+button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid #0B7A75;outline-offset:2px}
+@keyframes da-drift{0%{transform:translate(0,0) scale(1)}100%{transform:translate(70px,50px) scale(1.15)}}
+@keyframes da-wave{to{transform:translateX(-50%)}}
+@keyframes da-markin{from{background-size:0% 100%}to{background-size:100% 100%}}
+@keyframes da-pulse{0%{box-shadow:0 0 0 0 rgba(11,122,117,.5)}100%{box-shadow:0 0 0 18px rgba(11,122,117,0)}}
+@keyframes da-line{0%{transform:scaleX(0)}60%,100%{transform:scaleX(1)}}
+.da-mark{background-image:linear-gradient(transparent 62%,#9FE3DD 62%,#9FE3DD 94%,transparent 94%);background-repeat:no-repeat;background-size:100% 100%;animation:da-markin 1.4s ease-out .3s both}
+.da-pulse{animation:da-pulse 1.8s ease-out infinite}
+.da-card:hover .da-ico{transform:rotate(-8deg) scale(1.1)}.da-ico{transition:transform .2s ease}
+@keyframes da-in{from{opacity:0;transform:translateY(-6px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion: reduce){svg *{animation:none !important}.da-btn,.da-card{transition:none}.da-anim,.da-anim *,.da-mark,.da-pulse{animation:none !important}}
+</style>
+</head>
+<body>
+<div id="app">
+<div style="background: #F4F8FA; color: #0E2A3B; font-family: 'Manrope', system-ui, sans-serif; font-size: 17px; line-height: 1.6">
+
+<div style="position: relative; overflow: hidden; background: #EAF6F6">
+<div class="da-anim" aria-hidden="true" style="position: absolute; inset: 0; pointer-events: none">
+<div style="position: absolute; left: -120px; top: -140px; width: 460px; height: 460px; border-radius: 50%; background: rgba(59,184,176,.20); animation: da-drift 11s ease-in-out infinite alternate"></div>
+<div style="position: absolute; left: 38%; top: 300px; width: 300px; height: 300px; border-radius: 50%; background: rgba(29,111,184,.12); animation: da-drift 14s ease-in-out infinite alternate-reverse"></div>
+<div style="position: absolute; right: -100px; top: 40px; width: 380px; height: 380px; border-radius: 50%; background: rgba(159,227,221,.45); animation: da-drift 9s ease-in-out infinite alternate"></div>
+<div style="position: absolute; left: 22%; top: 60px; width: 26px; height: 26px; border-radius: 50%; border: 3px solid rgba(11,122,117,.35); animation: da-drift 6s ease-in-out infinite alternate"></div>
+<div style="position: absolute; left: 52%; top: 110px; width: 16px; height: 16px; border-radius: 50%; background: rgba(29,111,184,.35); animation: da-drift 7s ease-in-out infinite alternate-reverse"></div>
+</div>
+<header style="position: relative; max-width: 1200px; margin: 0 auto; padding: 22px 32px; display: flex; flex-wrap: wrap; gap: 12px 40px; align-items: center; justify-content: space-between">
+<a href="#inicio" style="display: flex; align-items: center; gap: 12px; font-weight: 800; font-size: 22px; letter-spacing: -0.3px">
+<svg aria-hidden="true" width="34" height="34" viewBox="0 0 34 34" fill="none"><rect width="34" height="34" rx="10" fill="#0B7A75"></rect><path d="M11 10c2-1.5 4 0 6 0s4-1.5 6 0c2.5 2 1.500 6.500 0.500 9.500-0.800 2.500-1.500 5.500-3 5.500s-1.500-4-3.500-4-2 4-3.500 4-2.200-3-3-5.500c-1-3-2-7.500 0.500-9.500z" stroke="#FFFFFF" stroke-width="1.800" stroke-linejoin="round"></path></svg>
+Clínica Alerce
+</a>
+<nav style="display: flex; flex-wrap: wrap; gap: 8px 30px; align-items: center; font-weight: 600; font-size: 16px">
+<a href="#tratamientos" style="padding: 12px 0">Tratamientos</a>
+<a href="#primera-visita" style="padding: 12px 0">Primera visita</a>
+<a href="#preguntas" style="padding: 12px 0">Preguntas</a>
+<a href="#equipo" style="padding: 12px 0">Equipo</a>
+<a class="da-btn" href="#agenda" style="background: #0B7A75; color: #FFFFFF; padding: 12px 22px; border-radius: 999px">Agendar hora</a>
+</nav>
+</header>
+
+<section id="inicio" style="position: relative; max-width: 1200px; margin: 0 auto; padding: 48px 32px 130px; display: flex; flex-wrap: wrap; gap: 48px 64px; align-items: center">
+<div style="flex: 1 1 460px; display: flex; flex-direction: column; gap: 26px">
+<div style="align-self: flex-start; background: #DDEFEE; color: #085450; font-weight: 700; font-size: 14px; padding: 8px 14px; border-radius: 999px">Ñuñoa · Atención de lunes a sábado</div>
+<h1 style="margin: 0; font-weight: 800; font-size: clamp(42px, 5.400vw, 72px); line-height: 1.04; letter-spacing: -2px; text-wrap: balance">Dentista <span class="da-mark">sin sorpresas</span>: sabes el precio antes de sentarte</h1>
+<p style="margin: 0; max-width: 520px; color: #3F5A6B; font-size: 19px">Evaluación con radiografía y presupuesto por escrito en la primera visita. Si hay dolor, te atendemos el mismo día.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 14px; align-items: center">
+<a class="da-btn da-pulse" href="#agenda" style="background: #0B7A75; color: #FFFFFF; padding: 16px 30px; border-radius: 999px; font-weight: 700">Agendar evaluación</a>
+<a href="#tratamientos" style="padding: 16px 20px; font-weight: 700">Ver tratamientos y precios</a>
+</div>
+</div>
+<div style="position: relative; flex: 1 1 380px; max-width: 500px; background: #FFFFFF; border-radius: 28px; display: flex; overflow: hidden; box-shadow: 0 30px 70px -34px rgba(14, 42, 59, 0.450)">
+<svg role="img" aria-label="Diente sano y brillante" viewBox="0 0 460 480" style="width: 100%; height: auto; display: block">
+<circle cx="230" cy="235" r="172" fill="none" stroke="#0B7A75" stroke-opacity="0.45" stroke-width="3" stroke-dasharray="3 15" stroke-linecap="round" style="transform-origin: 230px 235px; animation: da-spin 40s linear infinite"></circle>
+<circle cx="230" cy="235" r="136" fill="#D9F1EF"></circle>
+<circle cx="78" cy="430" r="9" fill="none" stroke="#0B7A75" stroke-width="2.500" style="animation: da-bubble 5s ease-in infinite"></circle>
+<circle cx="392" cy="436" r="6" fill="none" stroke="#0B7A75" stroke-width="2.500" style="animation: da-bubble 6s ease-in 1.5s infinite; opacity: 0"></circle>
+<circle cx="52" cy="300" r="5" fill="none" stroke="#0B7A75" stroke-width="2.500" style="animation: da-bubble 5.5s ease-in 3s infinite; opacity: 0"></circle>
+<circle cx="415" cy="290" r="8" fill="none" stroke="#0B7A75" stroke-width="2.500" style="animation: da-bubble 6.5s ease-in 2.2s infinite; opacity: 0"></circle>
+<g transform="translate(130,122)"><g style="animation: da-float 4s ease-in-out infinite">
+<path d="M100 30C70 5 20 10 15 60C10 100 30 120 38 160C44 190 50 215 66 215C84 215 80 165 100 165C120 165 116 215 134 215C150 215 156 190 162 160C170 120 190 100 185 60C180 10 130 5 100 30Z" fill="#FFFFFF" stroke="#0E2A3B" stroke-width="6" stroke-linejoin="round"></path>
+<path d="M40 62C42 44 56 34 74 36" fill="none" stroke="#7FD3CC" stroke-width="8" stroke-linecap="round"></path>
+<path d="M150 70C152 96 146 120 138 142" fill="none" stroke="#DCEFEE" stroke-width="8" stroke-linecap="round"></path>
+</g></g>
+<g transform="translate(92,118) scale(1.3)"><path d="M0-16C2-4 4-2 16 0C4 2 2 4 0 16C-2 4-4 2-16 0C-4-2-2-4 0-16Z" fill="#0B7A75" style="animation: da-twinkle 2.4s ease-in-out infinite"></path></g>
+<g transform="translate(372,128) scale(1.7)"><path d="M0-16C2-4 4-2 16 0C4 2 2 4 0 16C-2 4-4 2-16 0C-4-2-2-4 0-16Z" fill="#3BB8B0" style="animation: da-twinkle 2.8s ease-in-out .7s infinite"></path></g>
+<g transform="translate(118,352)"><path d="M0-16C2-4 4-2 16 0C4 2 2 4 0 16C-2 4-4 2-16 0C-4-2-2-4 0-16Z" fill="#3BB8B0" style="animation: da-twinkle 2.2s ease-in-out 1.2s infinite"></path></g>
+<g transform="translate(318,84) scale(.8)"><path d="M0-16C2-4 4-2 16 0C4 2 2 4 0 16C-2 4-4 2-16 0C-4-2-2-4 0-16Z" fill="#0B7A75" style="animation: da-twinkle 2s ease-in-out 1.6s infinite"></path></g>
+<g transform="translate(338,338)"><circle r="38" fill="#0B7A75" stroke="#FFFFFF" stroke-width="6"></circle><path d="M-15 1L-5 12L16-11" fill="none" stroke="#FFFFFF" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"></path></g>
+</svg>
+</div>
+</section>
+<div class="da-anim" aria-hidden="true" style="position: absolute; left: 0; right: 0; bottom: -1px; height: 70px; overflow: hidden; pointer-events: none">
+<svg viewBox="0 0 2880 80" preserveAspectRatio="none" style="position: absolute; left: 0; bottom: 0; width: 200%; min-width: 2880px; height: 70px; animation: da-wave 14s linear infinite"><path d="M0 40Q180 0 360 40T720 40T1080 40T1440 40T1800 40T2160 40T2520 40T2880 40V80H0Z" fill="#FFFFFF" fill-opacity="0.55"></path></svg>
+<svg viewBox="0 0 2880 80" preserveAspectRatio="none" style="position: absolute; left: 0; bottom: 0; width: 200%; min-width: 2880px; height: 46px; animation: da-wave 9s linear infinite reverse"><path d="M0 40Q180 0 360 40T720 40T1080 40T1440 40T1800 40T2160 40T2520 40T2880 40V80H0Z" fill="#FFFFFF"></path></svg>
+</div>
+</div>
+
+<section style="background: #FFFFFF; border-bottom: 1px solid #D5E2E8">
+<div style="max-width: 1200px; margin: 0 auto; padding: 32px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr)); gap: 20px 48px">
+<div style="display: flex; flex-direction: column; gap: 2px"><div style="font-weight: 800; font-size: 19px">Fonasa e Isapres</div><div style="color: #3F5A6B; font-size: 16px">Reembolso con boleta electrónica.</div></div>
+<div style="display: flex; flex-direction: column; gap: 2px"><div style="font-weight: 800; font-size: 19px">Urgencias el mismo día</div><div style="color: #3F5A6B; font-size: 16px">Llama antes de las 17:00.</div></div>
+<div style="display: flex; flex-direction: column; gap: 2px"><div style="font-weight: 800; font-size: 19px">Hasta 12 cuotas sin interés</div><div style="color: #3F5A6B; font-size: 16px">Con tarjetas de crédito bancarias.</div></div>
+</div>
+</section>
+
+<section id="tratamientos" style="max-width: 1200px; margin: 0 auto; padding: 96px 32px; display: flex; flex-direction: column; gap: 44px">
+<div style="display: flex; flex-direction: column; gap: 12px; max-width: 640px">
+<h2 style="margin: 0; font-weight: 800; font-size: 46px; line-height: 1.1; letter-spacing: -1.200px">Tratamientos y precios</h2>
+<p style="margin: 0; color: #3F5A6B">Valores de referencia. El presupuesto final te lo entregamos por escrito después de la evaluación.</p>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(320px, 100%), 1fr)); gap: 20px">
+<div class="da-card" style="background: #FFFFFF; border: 1px solid #D5E2E8; border-radius: 20px; padding: 28px; display: flex; flex-direction: column; gap: 10px"><div class="da-ico" aria-hidden="true" style="width: 52px; height: 52px; border-radius: 16px; background: #0B7A75; display: flex; align-items: center; justify-content: center; margin-bottom: 6px"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="10" r="6.500"></circle><path d="M15 15l6 6"></path></svg></div><div style="font-weight: 800; font-size: 21px">Evaluación y radiografía</div><div style="color: #3F5A6B; font-size: 16px; flex-grow: 1">Revisión completa, radiografía panorámica y plan de tratamiento.</div><div style="font-weight: 700; color: #085450">$15.000</div></div>
+<div class="da-card" style="background: #FFFFFF; border: 1px solid #D5E2E8; border-radius: 20px; padding: 28px; display: flex; flex-direction: column; gap: 10px"><div class="da-ico" aria-hidden="true" style="width: 52px; height: 52px; border-radius: 16px; background: #1D6FB8; display: flex; align-items: center; justify-content: center; margin-bottom: 6px"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2c1 6 3 8 9 9-6 1-8 3-9 9-1-6-3-8-9-9 6-1 8-3 9-9z"></path></svg></div><div style="font-weight: 800; font-size: 21px">Limpieza dental</div><div style="color: #3F5A6B; font-size: 16px; flex-grow: 1">Destartraje con ultrasonido y pulido. 40 minutos.</div><div style="font-weight: 700; color: #085450">Desde $35.000</div></div>
+<div class="da-card" style="background: #FFFFFF; border: 1px solid #D5E2E8; border-radius: 20px; padding: 28px; display: flex; flex-direction: column; gap: 10px"><div class="da-ico" aria-hidden="true" style="width: 52px; height: 52px; border-radius: 16px; background: #6C4BC2; display: flex; align-items: center; justify-content: center; margin-bottom: 6px"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5C9 3 4.500 3.500 4 8c-.4 3.500 1.500 5 2.200 8.500.5 2.500 1 4.500 2.300 4.500 1.600 0 1.500-4.500 3.500-4.500s1.900 4.500 3.500 4.500c1.300 0 1.800-2 2.300-4.500C18.500 13 20.400 11.500 20 8c-.5-4.500-5-5-8-3z"></path></svg></div><div style="font-weight: 800; font-size: 21px">Tapaduras de resina</div><div style="color: #3F5A6B; font-size: 16px; flex-grow: 1">Del color de tu diente, en una sola sesión.</div><div style="font-weight: 700; color: #085450">Desde $40.000</div></div>
+<div class="da-card" style="background: #FFFFFF; border: 1px solid #D5E2E8; border-radius: 20px; padding: 28px; display: flex; flex-direction: column; gap: 10px"><div class="da-ico" aria-hidden="true" style="width: 52px; height: 52px; border-radius: 16px; background: #B5651D; display: flex; align-items: center; justify-content: center; margin-bottom: 6px"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12h20"></path><rect x="4" y="9" width="4" height="6" rx="1"></rect><rect x="10" y="9" width="4" height="6" rx="1"></rect><rect x="16" y="9" width="4" height="6" rx="1"></rect></svg></div><div style="font-weight: 800; font-size: 21px">Ortodoncia</div><div style="color: #3F5A6B; font-size: 16px; flex-grow: 1">Frenillos metálicos, estéticos o alineadores invisibles.</div><div style="font-weight: 700; color: #085450">Cuota mensual desde $45.000</div></div>
+<div class="da-card" style="background: #FFFFFF; border: 1px solid #D5E2E8; border-radius: 20px; padding: 28px; display: flex; flex-direction: column; gap: 10px"><div class="da-ico" aria-hidden="true" style="width: 52px; height: 52px; border-radius: 16px; background: #C2476B; display: flex; align-items: center; justify-content: center; margin-bottom: 6px"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3h8l-1 5H9z"></path><path d="M9.500 11h5M10 14h4M10.500 17h3M12 8v13"></path></svg></div><div style="font-weight: 800; font-size: 21px">Implantes</div><div style="color: #3F5A6B; font-size: 16px; flex-grow: 1">Implante de titanio con corona de porcelana.</div><div style="font-weight: 700; color: #085450">Desde $690.000</div></div>
+<div class="da-card" style="background: #FFFFFF; border: 1px solid #D5E2E8; border-radius: 20px; padding: 28px; display: flex; flex-direction: column; gap: 10px"><div class="da-ico" aria-hidden="true" style="width: 52px; height: 52px; border-radius: 16px; background: #2E8B57; display: flex; align-items: center; justify-content: center; margin-bottom: 6px"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"></circle><path d="M8 14c1.500 2.500 6.500 2.500 8 0"></path><path d="M9 9.500v.5M15 9.500v.5"></path></svg></div><div style="font-weight: 800; font-size: 21px">Odontopediatría</div><div style="color: #3F5A6B; font-size: 16px; flex-grow: 1">Atención para niños desde el primer diente, sin apuro.</div><div style="font-weight: 700; color: #085450">Desde $25.000</div></div>
+</div>
+</section>
+
+<section id="primera-visita" style="background: #0E2A3B; color: #FFFFFF">
+<div style="max-width: 1200px; margin: 0 auto; padding: 96px 32px; display: flex; flex-direction: column; gap: 48px">
+<h2 style="margin: 0; font-weight: 800; font-size: 46px; line-height: 1.1; letter-spacing: -1.200px">Tu primera visita, paso a paso</h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); gap: 40px">
+<div style="display: flex; flex-direction: column; gap: 12px; position: relative; border-top: 2px solid #24475B; padding-top: 22px"><span class="da-anim" aria-hidden="true" style="position: absolute; left: 0; right: 0; top: -2px; height: 2px; background: #5FC9C2; transform-origin: left; animation: da-line 4s ease-in-out 0s infinite both"></span><div style="font-weight: 800; font-size: 15px; color: #8FDDD7; letter-spacing: 1px">PASO 1 · 30 MINUTOS</div><div style="font-weight: 800; font-size: 23px">Evaluación</div><div style="color: #C9D8E0">Revisamos tu boca y tomamos la radiografía en la misma clínica.</div></div>
+<div style="display: flex; flex-direction: column; gap: 12px; position: relative; border-top: 2px solid #24475B; padding-top: 22px"><span class="da-anim" aria-hidden="true" style="position: absolute; left: 0; right: 0; top: -2px; height: 2px; background: #5FC9C2; transform-origin: left; animation: da-line 4s ease-in-out .5s infinite both"></span><div style="font-weight: 800; font-size: 15px; color: #8FDDD7; letter-spacing: 1px">PASO 2 · EL MISMO DÍA</div><div style="font-weight: 800; font-size: 23px">Presupuesto por escrito</div><div style="color: #C9D8E0">Te explicamos qué es urgente y qué puede esperar, con el valor de cada cosa.</div></div>
+<div style="display: flex; flex-direction: column; gap: 12px; position: relative; border-top: 2px solid #24475B; padding-top: 22px"><span class="da-anim" aria-hidden="true" style="position: absolute; left: 0; right: 0; top: -2px; height: 2px; background: #5FC9C2; transform-origin: left; animation: da-line 4s ease-in-out 1s infinite both"></span><div style="font-weight: 800; font-size: 15px; color: #8FDDD7; letter-spacing: 1px">PASO 3 · CUANDO TÚ DECIDAS</div><div style="font-weight: 800; font-size: 23px">Tratamiento</div><div style="color: #C9D8E0">Agendas las sesiones a tu ritmo. El presupuesto se mantiene por 60 días.</div></div>
+</div>
+</div>
+</section>
+
+<section id="preguntas" style="max-width: 860px; margin: 0 auto; padding: 96px 32px 0; display: flex; flex-direction: column; gap: 32px">
+<h2 style="margin: 0; font-weight: 800; font-size: 46px; line-height: 1.1; letter-spacing: -1.200px">Preguntas frecuentes</h2>
+<div style="display: flex; flex-direction: column; border-top: 1px solid #D5E2E8">
+
+<div style="border-bottom: 1px solid #D5E2E8">
+<button type="button" class="da-q" aria-expanded="true" style="width: 100%; display: flex; justify-content: space-between; align-items: center; gap: 24px; background: none; border: 0; padding: 22px 12px; min-height: 56px; font: inherit; font-weight: 800; font-size: 20px; color: #0E2A3B; text-align: left; cursor: pointer; border-radius: 12px"><span>¿Puedo pedir reembolso en Fonasa o mi Isapre?</span><span aria-hidden="true" style="flex-shrink: 0; width: 34px; height: 34px; border-radius: 999px; background: #DDEFEE; color: #085450; display: flex; align-items: center; justify-content: center; font-size: 22px; line-height: 1">−</span></button>
+<p style="margin: 0; padding: 0 12px 24px; color: #3F5A6B; max-width: 680px; animation: da-in .25s ease">Sí. Emitimos boleta electrónica con el detalle de cada prestación para que pidas el reembolso.</p>
+</div>
+
+<div style="border-bottom: 1px solid #D5E2E8">
+<button type="button" class="da-q" aria-expanded="false" style="width: 100%; display: flex; justify-content: space-between; align-items: center; gap: 24px; background: none; border: 0; padding: 22px 12px; min-height: 56px; font: inherit; font-weight: 800; font-size: 20px; color: #0E2A3B; text-align: left; cursor: pointer; border-radius: 12px"><span>¿Duele la limpieza dental?</span><span aria-hidden="true" style="flex-shrink: 0; width: 34px; height: 34px; border-radius: 999px; background: #DDEFEE; color: #085450; display: flex; align-items: center; justify-content: center; font-size: 22px; line-height: 1">+</span></button>
+
+</div>
+
+<div style="border-bottom: 1px solid #D5E2E8">
+<button type="button" class="da-q" aria-expanded="false" style="width: 100%; display: flex; justify-content: space-between; align-items: center; gap: 24px; background: none; border: 0; padding: 22px 12px; min-height: 56px; font: inherit; font-weight: 800; font-size: 20px; color: #0E2A3B; text-align: left; cursor: pointer; border-radius: 12px"><span>¿Puedo pagar en cuotas?</span><span aria-hidden="true" style="flex-shrink: 0; width: 34px; height: 34px; border-radius: 999px; background: #DDEFEE; color: #085450; display: flex; align-items: center; justify-content: center; font-size: 22px; line-height: 1">+</span></button>
+
+</div>
+
+<div style="border-bottom: 1px solid #D5E2E8">
+<button type="button" class="da-q" aria-expanded="false" style="width: 100%; display: flex; justify-content: space-between; align-items: center; gap: 24px; background: none; border: 0; padding: 22px 12px; min-height: 56px; font: inherit; font-weight: 800; font-size: 20px; color: #0E2A3B; text-align: left; cursor: pointer; border-radius: 12px"><span>¿Qué hago si tengo una urgencia?</span><span aria-hidden="true" style="flex-shrink: 0; width: 34px; height: 34px; border-radius: 999px; background: #DDEFEE; color: #085450; display: flex; align-items: center; justify-content: center; font-size: 22px; line-height: 1">+</span></button>
+
+</div>
+
+</div>
+</section>
+
+<section id="equipo" style="max-width: 1200px; margin: 0 auto; padding: 96px 32px; display: flex; flex-wrap: wrap; gap: 48px 64px; align-items: center">
+<form id="agenda" style="flex: 1 1 400px; max-width: 520px; background: #FFFFFF; border: 1px solid #D5E2E8; border-radius: 24px; padding: 32px; box-sizing: border-box; display: flex; flex-direction: column; gap: 18px; box-shadow: 0 24px 60px -30px rgba(14, 42, 59, 0.350)">
+<div style="font-weight: 800; font-size: 24px; letter-spacing: -0.5px">Agenda tu hora</div>
+<div style="display: flex; flex-direction: column; gap: 6px"><label for="d-nombre" style="font-size: 14px; font-weight: 700">Nombre y apellido</label><input id="d-nombre" type="text" placeholder="Ej: Camila Soto" style="border: 1px solid #A9BDC8; border-radius: 12px; padding: 13px 14px; font: inherit; min-height: 48px; box-sizing: border-box; color: #0E2A3B; background: #FFFFFF"></div>
+<div style="display: flex; flex-direction: column; gap: 6px"><label for="d-fono" style="font-size: 14px; font-weight: 700">Teléfono</label><input id="d-fono" type="tel" placeholder="+56 9" style="border: 1px solid #A9BDC8; border-radius: 12px; padding: 13px 14px; font: inherit; min-height: 48px; box-sizing: border-box; color: #0E2A3B; background: #FFFFFF"></div>
+<div style="display: flex; flex-direction: column; gap: 6px"><label for="d-motivo" style="font-size: 14px; font-weight: 700">Motivo</label><select id="d-motivo" style="border: 1px solid #A9BDC8; border-radius: 12px; padding: 13px 14px; font: inherit; min-height: 48px; box-sizing: border-box; color: #0E2A3B; background: #FFFFFF"><option>Evaluación general</option><option>Dolor o urgencia</option><option>Limpieza</option><option>Ortodoncia</option><option>Implantes</option></select></div>
+<button type="button" class="da-btn" style="background: #0E2A3B; color: #FFFFFF; border: 0; border-radius: 999px; padding: 15px 24px; font: inherit; font-weight: 700; min-height: 52px; cursor: pointer">Pedir hora</button>
+
+<div style="font-size: 14px; color: #3F5A6B">Te llamamos para confirmar día y hora.</div>
+</form>
+<div style="flex: 1 1 400px; display: flex; flex-direction: column; gap: 22px">
+<h2 style="margin: 0; font-weight: 800; font-size: 46px; line-height: 1.1; letter-spacing: -1.200px">Siempre te atiende el mismo dentista</h2>
+<p style="margin: 0; color: #3F5A6B">Somos seis profesionales: odontología general, ortodoncia, implantes, endodoncia y odontopediatría. Tu ficha y tu dentista de cabecera no cambian de una visita a otra.</p>
+<div style="display: flex; flex-direction: column">
+<div style="display: flex; justify-content: space-between; gap: 24px; padding: 14px 0; border-top: 1px solid #D5E2E8"><span style="font-weight: 700">Lunes a viernes</span><span style="font-variant-numeric: tabular-nums">9:00 a 20:00</span></div>
+<div style="display: flex; justify-content: space-between; gap: 24px; padding: 14px 0; border-top: 1px solid #D5E2E8"><span style="font-weight: 700">Sábado</span><span style="font-variant-numeric: tabular-nums">9:00 a 14:00</span></div>
+<div style="display: flex; justify-content: space-between; gap: 24px; padding: 14px 0; border-top: 1px solid #D5E2E8; border-bottom: 1px solid #D5E2E8"><span style="font-weight: 700">Dirección</span><span>Av. Ejemplo 2345, of. 301, Ñuñoa</span></div>
+</div>
+<a class="da-btn" href="#agenda" style="align-self: flex-start; background: #0B7A75; color: #FFFFFF; padding: 16px 30px; border-radius: 999px; font-weight: 700">Agendar evaluación</a>
+</div>
+</section>
+
+<footer style="background: #FFFFFF; border-top: 1px solid #D5E2E8">
+<div style="max-width: 1200px; margin: 0 auto; padding: 32px; display: flex; flex-wrap: wrap; gap: 12px 40px; justify-content: space-between; color: #3F5A6B; font-size: 15px">
+<span>Clínica Dental Alerce · Av. Ejemplo 2345, of. 301, Ñuñoa</span>
+<span>contacto@clinicaalerce.example · +56 2 0000 0000</span>
+</div>
+</footer>
+
+</div>
+</div>
+<template id="plantilla">
+<div style="background: #F4F8FA; color: #0E2A3B; font-family: 'Manrope', system-ui, sans-serif; font-size: 17px; line-height: 1.6">
+
+<div style="position: relative; overflow: hidden; background: #EAF6F6">
+<div class="da-anim" aria-hidden="true" style="position: absolute; inset: 0; pointer-events: none">
+<div style="position: absolute; left: -120px; top: -140px; width: 460px; height: 460px; border-radius: 50%; background: rgba(59,184,176,.20); animation: da-drift 11s ease-in-out infinite alternate"></div>
+<div style="position: absolute; left: 38%; top: 300px; width: 300px; height: 300px; border-radius: 50%; background: rgba(29,111,184,.12); animation: da-drift 14s ease-in-out infinite alternate-reverse"></div>
+<div style="position: absolute; right: -100px; top: 40px; width: 380px; height: 380px; border-radius: 50%; background: rgba(159,227,221,.45); animation: da-drift 9s ease-in-out infinite alternate"></div>
+<div style="position: absolute; left: 22%; top: 60px; width: 26px; height: 26px; border-radius: 50%; border: 3px solid rgba(11,122,117,.35); animation: da-drift 6s ease-in-out infinite alternate"></div>
+<div style="position: absolute; left: 52%; top: 110px; width: 16px; height: 16px; border-radius: 50%; background: rgba(29,111,184,.35); animation: da-drift 7s ease-in-out infinite alternate-reverse"></div>
+</div>
+<header style="position: relative; max-width: 1200px; margin: 0 auto; padding: 22px 32px; display: flex; flex-wrap: wrap; gap: 12px 40px; align-items: center; justify-content: space-between">
+<a href="#inicio" style="display: flex; align-items: center; gap: 12px; font-weight: 800; font-size: 22px; letter-spacing: -0.3px">
+<svg aria-hidden="true" width="34" height="34" viewBox="0 0 34 34" fill="none"><rect width="34" height="34" rx="10" fill="#0B7A75"/><path d="M11 10c2-1.5 4 0 6 0s4-1.5 6 0c2.5 2 1.500 6.500 0.500 9.500-0.800 2.500-1.500 5.500-3 5.500s-1.500-4-3.500-4-2 4-3.500 4-2.200-3-3-5.500c-1-3-2-7.500 0.500-9.500z" stroke="#FFFFFF" stroke-width="1.800" stroke-linejoin="round"/></svg>
+Clínica Alerce
+</a>
+<nav style="display: flex; flex-wrap: wrap; gap: 8px 30px; align-items: center; font-weight: 600; font-size: 16px">
+<a href="#tratamientos" style="padding: 12px 0">Tratamientos</a>
+<a href="#primera-visita" style="padding: 12px 0">Primera visita</a>
+<a href="#preguntas" style="padding: 12px 0">Preguntas</a>
+<a href="#equipo" style="padding: 12px 0">Equipo</a>
+<a class="da-btn" href="#agenda" style="background: #0B7A75; color: #FFFFFF; padding: 12px 22px; border-radius: 999px">Agendar hora</a>
+</nav>
+</header>
+
+<section id="inicio" style="position: relative; max-width: 1200px; margin: 0 auto; padding: 48px 32px 130px; display: flex; flex-wrap: wrap; gap: 48px 64px; align-items: center">
+<div style="flex: 1 1 460px; display: flex; flex-direction: column; gap: 26px">
+<div style="align-self: flex-start; background: #DDEFEE; color: #085450; font-weight: 700; font-size: 14px; padding: 8px 14px; border-radius: 999px">Ñuñoa · Atención de lunes a sábado</div>
+<h1 style="margin: 0; font-weight: 800; font-size: clamp(42px, 5.400vw, 72px); line-height: 1.04; letter-spacing: -2px; text-wrap: balance">Dentista <span class="da-mark">sin sorpresas</span>: sabes el precio antes de sentarte</h1>
+<p style="margin: 0; max-width: 520px; color: #3F5A6B; font-size: 19px">Evaluación con radiografía y presupuesto por escrito en la primera visita. Si hay dolor, te atendemos el mismo día.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 14px; align-items: center">
+<a class="da-btn da-pulse" href="#agenda" style="background: #0B7A75; color: #FFFFFF; padding: 16px 30px; border-radius: 999px; font-weight: 700">Agendar evaluación</a>
+<a href="#tratamientos" style="padding: 16px 20px; font-weight: 700">Ver tratamientos y precios</a>
+</div>
+</div>
+<div style="position: relative; flex: 1 1 380px; max-width: 500px; background: #FFFFFF; border-radius: 28px; display: flex; overflow: hidden; box-shadow: 0 30px 70px -34px rgba(14, 42, 59, 0.450)">
+<svg role="img" aria-label="Diente sano y brillante" viewBox="0 0 460 480" style="width: 100%; height: auto; display: block">
+<circle cx="230" cy="235" r="172" fill="none" stroke="#0B7A75" stroke-opacity="0.45" stroke-width="3" stroke-dasharray="3 15" stroke-linecap="round" style="transform-origin: 230px 235px; animation: da-spin 40s linear infinite"/>
+<circle cx="230" cy="235" r="136" fill="#D9F1EF"/>
+<circle cx="78" cy="430" r="9" fill="none" stroke="#0B7A75" stroke-width="2.500" style="animation: da-bubble 5s ease-in infinite"/>
+<circle cx="392" cy="436" r="6" fill="none" stroke="#0B7A75" stroke-width="2.500" style="animation: da-bubble 6s ease-in 1.5s infinite; opacity: 0"/>
+<circle cx="52" cy="300" r="5" fill="none" stroke="#0B7A75" stroke-width="2.500" style="animation: da-bubble 5.5s ease-in 3s infinite; opacity: 0"/>
+<circle cx="415" cy="290" r="8" fill="none" stroke="#0B7A75" stroke-width="2.500" style="animation: da-bubble 6.5s ease-in 2.2s infinite; opacity: 0"/>
+<g transform="translate(130,122)"><g style="animation: da-float 4s ease-in-out infinite">
+<path d="M100 30C70 5 20 10 15 60C10 100 30 120 38 160C44 190 50 215 66 215C84 215 80 165 100 165C120 165 116 215 134 215C150 215 156 190 162 160C170 120 190 100 185 60C180 10 130 5 100 30Z" fill="#FFFFFF" stroke="#0E2A3B" stroke-width="6" stroke-linejoin="round"/>
+<path d="M40 62C42 44 56 34 74 36" fill="none" stroke="#7FD3CC" stroke-width="8" stroke-linecap="round"/>
+<path d="M150 70C152 96 146 120 138 142" fill="none" stroke="#DCEFEE" stroke-width="8" stroke-linecap="round"/>
+</g></g>
+<g transform="translate(92,118) scale(1.3)"><path d="M0-16C2-4 4-2 16 0C4 2 2 4 0 16C-2 4-4 2-16 0C-4-2-2-4 0-16Z" fill="#0B7A75" style="animation: da-twinkle 2.4s ease-in-out infinite"/></g>
+<g transform="translate(372,128) scale(1.7)"><path d="M0-16C2-4 4-2 16 0C4 2 2 4 0 16C-2 4-4 2-16 0C-4-2-2-4 0-16Z" fill="#3BB8B0" style="animation: da-twinkle 2.8s ease-in-out .7s infinite"/></g>
+<g transform="translate(118,352)"><path d="M0-16C2-4 4-2 16 0C4 2 2 4 0 16C-2 4-4 2-16 0C-4-2-2-4 0-16Z" fill="#3BB8B0" style="animation: da-twinkle 2.2s ease-in-out 1.2s infinite"/></g>
+<g transform="translate(318,84) scale(.8)"><path d="M0-16C2-4 4-2 16 0C4 2 2 4 0 16C-2 4-4 2-16 0C-4-2-2-4 0-16Z" fill="#0B7A75" style="animation: da-twinkle 2s ease-in-out 1.6s infinite"/></g>
+<g transform="translate(338,338)"><circle r="38" fill="#0B7A75" stroke="#FFFFFF" stroke-width="6"/><path d="M-15 1L-5 12L16-11" fill="none" stroke="#FFFFFF" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></g>
+</svg>
+</div>
+</section>
+<div class="da-anim" aria-hidden="true" style="position: absolute; left: 0; right: 0; bottom: -1px; height: 70px; overflow: hidden; pointer-events: none">
+<svg viewBox="0 0 2880 80" preserveAspectRatio="none" style="position: absolute; left: 0; bottom: 0; width: 200%; min-width: 2880px; height: 70px; animation: da-wave 14s linear infinite"><path d="M0 40Q180 0 360 40T720 40T1080 40T1440 40T1800 40T2160 40T2520 40T2880 40V80H0Z" fill="#FFFFFF" fill-opacity="0.55"/></svg>
+<svg viewBox="0 0 2880 80" preserveAspectRatio="none" style="position: absolute; left: 0; bottom: 0; width: 200%; min-width: 2880px; height: 46px; animation: da-wave 9s linear infinite reverse"><path d="M0 40Q180 0 360 40T720 40T1080 40T1440 40T1800 40T2160 40T2520 40T2880 40V80H0Z" fill="#FFFFFF"/></svg>
+</div>
+</div>
+
+<section style="background: #FFFFFF; border-bottom: 1px solid #D5E2E8">
+<div style="max-width: 1200px; margin: 0 auto; padding: 32px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr)); gap: 20px 48px">
+<div style="display: flex; flex-direction: column; gap: 2px"><div style="font-weight: 800; font-size: 19px">Fonasa e Isapres</div><div style="color: #3F5A6B; font-size: 16px">Reembolso con boleta electrónica.</div></div>
+<div style="display: flex; flex-direction: column; gap: 2px"><div style="font-weight: 800; font-size: 19px">Urgencias el mismo día</div><div style="color: #3F5A6B; font-size: 16px">Llama antes de las 17:00.</div></div>
+<div style="display: flex; flex-direction: column; gap: 2px"><div style="font-weight: 800; font-size: 19px">Hasta 12 cuotas sin interés</div><div style="color: #3F5A6B; font-size: 16px">Con tarjetas de crédito bancarias.</div></div>
+</div>
+</section>
+
+<section id="tratamientos" style="max-width: 1200px; margin: 0 auto; padding: 96px 32px; display: flex; flex-direction: column; gap: 44px">
+<div style="display: flex; flex-direction: column; gap: 12px; max-width: 640px">
+<h2 style="margin: 0; font-weight: 800; font-size: 46px; line-height: 1.1; letter-spacing: -1.200px">Tratamientos y precios</h2>
+<p style="margin: 0; color: #3F5A6B">Valores de referencia. El presupuesto final te lo entregamos por escrito después de la evaluación.</p>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(320px, 100%), 1fr)); gap: 20px">
+<div class="da-card" style="background: #FFFFFF; border: 1px solid #D5E2E8; border-radius: 20px; padding: 28px; display: flex; flex-direction: column; gap: 10px"><div class="da-ico" aria-hidden="true" style="width: 52px; height: 52px; border-radius: 16px; background: #0B7A75; display: flex; align-items: center; justify-content: center; margin-bottom: 6px"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="10" r="6.500"/><path d="M15 15l6 6"/></svg></div><div style="font-weight: 800; font-size: 21px">Evaluación y radiografía</div><div style="color: #3F5A6B; font-size: 16px; flex-grow: 1">Revisión completa, radiografía panorámica y plan de tratamiento.</div><div style="font-weight: 700; color: #085450">$15.000</div></div>
+<div class="da-card" style="background: #FFFFFF; border: 1px solid #D5E2E8; border-radius: 20px; padding: 28px; display: flex; flex-direction: column; gap: 10px"><div class="da-ico" aria-hidden="true" style="width: 52px; height: 52px; border-radius: 16px; background: #1D6FB8; display: flex; align-items: center; justify-content: center; margin-bottom: 6px"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2c1 6 3 8 9 9-6 1-8 3-9 9-1-6-3-8-9-9 6-1 8-3 9-9z"/></svg></div><div style="font-weight: 800; font-size: 21px">Limpieza dental</div><div style="color: #3F5A6B; font-size: 16px; flex-grow: 1">Destartraje con ultrasonido y pulido. 40 minutos.</div><div style="font-weight: 700; color: #085450">Desde $35.000</div></div>
+<div class="da-card" style="background: #FFFFFF; border: 1px solid #D5E2E8; border-radius: 20px; padding: 28px; display: flex; flex-direction: column; gap: 10px"><div class="da-ico" aria-hidden="true" style="width: 52px; height: 52px; border-radius: 16px; background: #6C4BC2; display: flex; align-items: center; justify-content: center; margin-bottom: 6px"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5C9 3 4.500 3.500 4 8c-.4 3.500 1.500 5 2.200 8.500.5 2.500 1 4.500 2.300 4.500 1.600 0 1.500-4.500 3.500-4.500s1.900 4.500 3.500 4.500c1.300 0 1.800-2 2.300-4.500C18.500 13 20.400 11.500 20 8c-.5-4.500-5-5-8-3z"/></svg></div><div style="font-weight: 800; font-size: 21px">Tapaduras de resina</div><div style="color: #3F5A6B; font-size: 16px; flex-grow: 1">Del color de tu diente, en una sola sesión.</div><div style="font-weight: 700; color: #085450">Desde $40.000</div></div>
+<div class="da-card" style="background: #FFFFFF; border: 1px solid #D5E2E8; border-radius: 20px; padding: 28px; display: flex; flex-direction: column; gap: 10px"><div class="da-ico" aria-hidden="true" style="width: 52px; height: 52px; border-radius: 16px; background: #B5651D; display: flex; align-items: center; justify-content: center; margin-bottom: 6px"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12h20"/><rect x="4" y="9" width="4" height="6" rx="1"/><rect x="10" y="9" width="4" height="6" rx="1"/><rect x="16" y="9" width="4" height="6" rx="1"/></svg></div><div style="font-weight: 800; font-size: 21px">Ortodoncia</div><div style="color: #3F5A6B; font-size: 16px; flex-grow: 1">Frenillos metálicos, estéticos o alineadores invisibles.</div><div style="font-weight: 700; color: #085450">Cuota mensual desde $45.000</div></div>
+<div class="da-card" style="background: #FFFFFF; border: 1px solid #D5E2E8; border-radius: 20px; padding: 28px; display: flex; flex-direction: column; gap: 10px"><div class="da-ico" aria-hidden="true" style="width: 52px; height: 52px; border-radius: 16px; background: #C2476B; display: flex; align-items: center; justify-content: center; margin-bottom: 6px"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3h8l-1 5H9z"/><path d="M9.500 11h5M10 14h4M10.500 17h3M12 8v13"/></svg></div><div style="font-weight: 800; font-size: 21px">Implantes</div><div style="color: #3F5A6B; font-size: 16px; flex-grow: 1">Implante de titanio con corona de porcelana.</div><div style="font-weight: 700; color: #085450">Desde $690.000</div></div>
+<div class="da-card" style="background: #FFFFFF; border: 1px solid #D5E2E8; border-radius: 20px; padding: 28px; display: flex; flex-direction: column; gap: 10px"><div class="da-ico" aria-hidden="true" style="width: 52px; height: 52px; border-radius: 16px; background: #2E8B57; display: flex; align-items: center; justify-content: center; margin-bottom: 6px"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M8 14c1.500 2.500 6.500 2.500 8 0"/><path d="M9 9.500v.5M15 9.500v.5"/></svg></div><div style="font-weight: 800; font-size: 21px">Odontopediatría</div><div style="color: #3F5A6B; font-size: 16px; flex-grow: 1">Atención para niños desde el primer diente, sin apuro.</div><div style="font-weight: 700; color: #085450">Desde $25.000</div></div>
+</div>
+</section>
+
+<section id="primera-visita" style="background: #0E2A3B; color: #FFFFFF">
+<div style="max-width: 1200px; margin: 0 auto; padding: 96px 32px; display: flex; flex-direction: column; gap: 48px">
+<h2 style="margin: 0; font-weight: 800; font-size: 46px; line-height: 1.1; letter-spacing: -1.200px">Tu primera visita, paso a paso</h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); gap: 40px">
+<div style="display: flex; flex-direction: column; gap: 12px; position: relative; border-top: 2px solid #24475B; padding-top: 22px"><span class="da-anim" aria-hidden="true" style="position: absolute; left: 0; right: 0; top: -2px; height: 2px; background: #5FC9C2; transform-origin: left; animation: da-line 4s ease-in-out 0s infinite both"></span><div style="font-weight: 800; font-size: 15px; color: #8FDDD7; letter-spacing: 1px">PASO 1 · 30 MINUTOS</div><div style="font-weight: 800; font-size: 23px">Evaluación</div><div style="color: #C9D8E0">Revisamos tu boca y tomamos la radiografía en la misma clínica.</div></div>
+<div style="display: flex; flex-direction: column; gap: 12px; position: relative; border-top: 2px solid #24475B; padding-top: 22px"><span class="da-anim" aria-hidden="true" style="position: absolute; left: 0; right: 0; top: -2px; height: 2px; background: #5FC9C2; transform-origin: left; animation: da-line 4s ease-in-out .5s infinite both"></span><div style="font-weight: 800; font-size: 15px; color: #8FDDD7; letter-spacing: 1px">PASO 2 · EL MISMO DÍA</div><div style="font-weight: 800; font-size: 23px">Presupuesto por escrito</div><div style="color: #C9D8E0">Te explicamos qué es urgente y qué puede esperar, con el valor de cada cosa.</div></div>
+<div style="display: flex; flex-direction: column; gap: 12px; position: relative; border-top: 2px solid #24475B; padding-top: 22px"><span class="da-anim" aria-hidden="true" style="position: absolute; left: 0; right: 0; top: -2px; height: 2px; background: #5FC9C2; transform-origin: left; animation: da-line 4s ease-in-out 1s infinite both"></span><div style="font-weight: 800; font-size: 15px; color: #8FDDD7; letter-spacing: 1px">PASO 3 · CUANDO TÚ DECIDAS</div><div style="font-weight: 800; font-size: 23px">Tratamiento</div><div style="color: #C9D8E0">Agendas las sesiones a tu ritmo. El presupuesto se mantiene por 60 días.</div></div>
+</div>
+</div>
+</section>
+
+<section id="preguntas" style="max-width: 860px; margin: 0 auto; padding: 96px 32px 0; display: flex; flex-direction: column; gap: 32px">
+<h2 style="margin: 0; font-weight: 800; font-size: 46px; line-height: 1.1; letter-spacing: -1.200px">Preguntas frecuentes</h2>
+<div style="display: flex; flex-direction: column; border-top: 1px solid #D5E2E8">
+<sc-for list="{{ faqs }}" as="f" hint-placeholder-count="4">
+<div style="border-bottom: 1px solid #D5E2E8">
+<button type="button" class="da-q" onClick="{{ f.toggle }}" aria-expanded="{{ f.open }}" style="width: 100%; display: flex; justify-content: space-between; align-items: center; gap: 24px; background: none; border: 0; padding: 22px 12px; min-height: 56px; font: inherit; font-weight: 800; font-size: 20px; color: #0E2A3B; text-align: left; cursor: pointer; border-radius: 12px"><span>{{f.q}}</span><span aria-hidden="true" style="flex-shrink: 0; width: 34px; height: 34px; border-radius: 999px; background: #DDEFEE; color: #085450; display: flex; align-items: center; justify-content: center; font-size: 22px; line-height: 1">{{f.sign}}</span></button>
+<sc-if value="{{ f.open }}" hint-placeholder-val="{{ false }}"><p style="margin: 0; padding: 0 12px 24px; color: #3F5A6B; max-width: 680px; animation: da-in .25s ease">{{f.a}}</p></sc-if>
+</div>
+</sc-for>
+</div>
+</section>
+
+<section id="equipo" style="max-width: 1200px; margin: 0 auto; padding: 96px 32px; display: flex; flex-wrap: wrap; gap: 48px 64px; align-items: center">
+<form id="agenda" style="flex: 1 1 400px; max-width: 520px; background: #FFFFFF; border: 1px solid #D5E2E8; border-radius: 24px; padding: 32px; box-sizing: border-box; display: flex; flex-direction: column; gap: 18px; box-shadow: 0 24px 60px -30px rgba(14, 42, 59, 0.350)">
+<div style="font-weight: 800; font-size: 24px; letter-spacing: -0.5px">Agenda tu hora</div>
+<div style="display: flex; flex-direction: column; gap: 6px"><label for="d-nombre" style="font-size: 14px; font-weight: 700">Nombre y apellido</label><input id="d-nombre" type="text" placeholder="Ej: Camila Soto" style="border: 1px solid #A9BDC8; border-radius: 12px; padding: 13px 14px; font: inherit; min-height: 48px; box-sizing: border-box; color: #0E2A3B; background: #FFFFFF"></div>
+<div style="display: flex; flex-direction: column; gap: 6px"><label for="d-fono" style="font-size: 14px; font-weight: 700">Teléfono</label><input id="d-fono" type="tel" placeholder="+56 9" style="border: 1px solid #A9BDC8; border-radius: 12px; padding: 13px 14px; font: inherit; min-height: 48px; box-sizing: border-box; color: #0E2A3B; background: #FFFFFF"></div>
+<div style="display: flex; flex-direction: column; gap: 6px"><label for="d-motivo" style="font-size: 14px; font-weight: 700">Motivo</label><select id="d-motivo" style="border: 1px solid #A9BDC8; border-radius: 12px; padding: 13px 14px; font: inherit; min-height: 48px; box-sizing: border-box; color: #0E2A3B; background: #FFFFFF"><option>Evaluación general</option><option>Dolor o urgencia</option><option>Limpieza</option><option>Ortodoncia</option><option>Implantes</option></select></div>
+<button type="button" class="da-btn" onClick="{{ pedir }}" style="background: #0E2A3B; color: #FFFFFF; border: 0; border-radius: 999px; padding: 15px 24px; font: inherit; font-weight: 700; min-height: 52px; cursor: pointer">Pedir hora</button>
+<sc-if value="{{ enviada }}" hint-placeholder-val="{{ false }}"><div role="status" style="background: #DDEFEE; color: #085450; border-radius: 12px; padding: 12px 14px; font-size: 15px; font-weight: 600; animation: da-in .3s ease">Solicitud registrada. Esto es una demostración: en el sitio real la clínica recibe tus datos y te llama.</div></sc-if>
+<div style="font-size: 14px; color: #3F5A6B">Te llamamos para confirmar día y hora.</div>
+</form>
+<div style="flex: 1 1 400px; display: flex; flex-direction: column; gap: 22px">
+<h2 style="margin: 0; font-weight: 800; font-size: 46px; line-height: 1.1; letter-spacing: -1.200px">Siempre te atiende el mismo dentista</h2>
+<p style="margin: 0; color: #3F5A6B">Somos seis profesionales: odontología general, ortodoncia, implantes, endodoncia y odontopediatría. Tu ficha y tu dentista de cabecera no cambian de una visita a otra.</p>
+<div style="display: flex; flex-direction: column">
+<div style="display: flex; justify-content: space-between; gap: 24px; padding: 14px 0; border-top: 1px solid #D5E2E8"><span style="font-weight: 700">Lunes a viernes</span><span style="font-variant-numeric: tabular-nums">9:00 a 20:00</span></div>
+<div style="display: flex; justify-content: space-between; gap: 24px; padding: 14px 0; border-top: 1px solid #D5E2E8"><span style="font-weight: 700">Sábado</span><span style="font-variant-numeric: tabular-nums">9:00 a 14:00</span></div>
+<div style="display: flex; justify-content: space-between; gap: 24px; padding: 14px 0; border-top: 1px solid #D5E2E8; border-bottom: 1px solid #D5E2E8"><span style="font-weight: 700">Dirección</span><span>Av. Ejemplo 2345, of. 301, Ñuñoa</span></div>
+</div>
+<a class="da-btn" href="#agenda" style="align-self: flex-start; background: #0B7A75; color: #FFFFFF; padding: 16px 30px; border-radius: 999px; font-weight: 700">Agendar evaluación</a>
+</div>
+</section>
+
+<footer style="background: #FFFFFF; border-top: 1px solid #D5E2E8">
+<div style="max-width: 1200px; margin: 0 auto; padding: 32px; display: flex; flex-wrap: wrap; gap: 12px 40px; justify-content: space-between; color: #3F5A6B; font-size: 15px">
+<span>Clínica Dental Alerce · Av. Ejemplo 2345, of. 301, Ñuñoa</span>
+<span>contacto@clinicaalerce.example · +56 2 0000 0000</span>
+</div>
+</footer>
+
+</div>
+</template>
+<script>
+/* Motor mínimo: dibuja la plantilla y la actualiza al cambiar el estado */
+class DCLogic {
+  constructor() { this.props = {}; this.state = undefined; }
+  setState(patch) { this.state = Object.assign({}, this.state, patch); render(); }
+}
+
+class Component extends DCLogic {
+renderVals() {
+const st = Object.assign({ open: 0, enviada: false }, this.state);
+const qs = [
+['¿Puedo pedir reembolso en Fonasa o mi Isapre?', 'Sí. Emitimos boleta electrónica con el detalle de cada prestación para que pidas el reembolso.'],
+['¿Duele la limpieza dental?', 'Usamos ultrasonido y la mayoría de los pacientes siente solo una molestia leve. Si tienes sensibilidad, aplicamos anestesia tópica.'],
+['¿Puedo pagar en cuotas?', 'Sí, hasta 12 cuotas sin interés con tarjetas de crédito bancarias.'],
+['¿Qué hago si tengo una urgencia?', 'Llama antes de las 17:00 y te damos hora para el mismo día.']
+];
+return {
+accent: this.props.accent ?? '#0B7A75',
+enviada: st.enviada,
+pedir: () => this.setState({ enviada: true }),
+faqs: qs.map(([q, a], i) => ({
+q, a, open: st.open === i, sign: st.open === i ? '−' : '+',
+toggle: () => this.setState({ open: st.open === i ? -1 : i })
+}))
+};
+}
+}
+
+const app = new Component();
+const root = document.getElementById('app');
+const tpl = document.getElementById('plantilla').content;
+const EVENTS = { onClick: ['click'], onChange: ['input', 'change'], onInput: ['input'], onSubmit: ['submit'] };
+const look = (p, sc) => {
+  p = p.trim();
+  if (p === 'true') return true;
+  if (p === 'false') return false;
+  if (/^-?\d+(\.\d+)?$/.test(p)) return Number(p);
+  let v = sc;
+  for (const k of p.split('.')) { if (v == null) return undefined; v = v[k]; }
+  return v;
+};
+const interp = (str, sc) => {
+  const m = str.match(/^\s*\{\{([^}]+)\}\}\s*$/);
+  if (m) return look(m[1], sc);
+  return str.replace(/\{\{([^}]+)\}\}/g, (_, p) => { const v = look(p, sc); return v == null ? '' : v; });
+};
+function build(n, sc, out) {
+  if (n.nodeType === 3) { out.push(document.createTextNode(interp(n.nodeValue, sc))); return; }
+  if (n.nodeType !== 1) return;
+  const tag = n.localName;
+  if (tag === 'sc-for') {
+    const list = look(n.getAttribute('list').replace(/[{}]/g, ''), sc) || [];
+    const as = n.getAttribute('as');
+    list.forEach((it, i) => { const s2 = Object.assign({}, sc, { [as]: it, $index: i }); n.childNodes.forEach(c => build(c, s2, out)); });
+    return;
+  }
+  if (tag === 'sc-if') {
+    if (look(n.getAttribute('value').replace(/[{}]/g, ''), sc)) n.childNodes.forEach(c => build(c, sc, out));
+    return;
+  }
+  const el = n.cloneNode(false);
+  el._h = {};
+  for (const a of [...n.attributes]) {
+    if (a.name.startsWith('hint-')) { el.removeAttribute(a.name); continue; }
+    let v = interp(a.value, sc);
+    if (v === '__FUEGO__') { const f = document.querySelector('img[data-fuego]'); v = f ? f.getAttribute('src') : ''; }
+    const ev = Object.keys(EVENTS).find(k => k.toLowerCase() === a.name);
+    if (ev) { el.removeAttribute(a.name); if (typeof v === 'function') EVENTS[ev].forEach(t => { el._h[t] = v; }); continue; }
+    if (a.name.startsWith('aria-') && typeof v === 'boolean') { el.setAttribute(a.name, String(v)); continue; }
+    if (typeof v === 'function' || v === false || v == null) el.removeAttribute(a.name);
+    else el.setAttribute(a.name, v);
+  }
+  const kids = [];
+  n.childNodes.forEach(c => build(c, sc, kids));
+  kids.forEach(k => el.appendChild(k));
+  out.push(el);
+}
+function listen(el, h) {
+  el._h = h;
+  for (const t of Object.keys(h)) {
+    if (!el['_on' + t]) { el['_on' + t] = true; el.addEventListener(t, e => { const f = el._h && el._h[t]; if (f) f(e); }); }
+  }
+}
+function patch(parent, nodes) {
+  nodes.forEach((nu, i) => {
+    const old = parent.childNodes[i];
+    if (!old) { parent.appendChild(nu); if (nu.nodeType === 1) wire(nu); return; }
+    if (old.nodeType !== nu.nodeType || (old.nodeType === 1 && old.localName !== nu.localName)) {
+      parent.replaceChild(nu, old); if (nu.nodeType === 1) wire(nu); return;
+    }
+    if (old.nodeType === 3) { if (old.nodeValue !== nu.nodeValue) old.nodeValue = nu.nodeValue; return; }
+    for (const a of [...old.attributes]) if (!nu.hasAttribute(a.name)) old.removeAttribute(a.name);
+    for (const a of [...nu.attributes]) if (old.getAttribute(a.name) !== a.value) old.setAttribute(a.name, a.value);
+    if ('value' in old && nu.hasAttribute('value') && document.activeElement !== old) old.value = nu.getAttribute('value');
+    listen(old, nu._h || {});
+    patch(old, [...nu.childNodes]);
+  });
+  while (parent.childNodes.length > nodes.length) parent.removeChild(parent.lastChild);
+}
+function wire(el) { listen(el, el._h || {}); el.childNodes.forEach(c => { if (c.nodeType === 1) wire(c); }); }
+function render() {
+  const vals = app.renderVals();
+  const out = [];
+  tpl.childNodes.forEach(c => build(c, vals, out));
+  patch(root, out);
+}
+render();
+if (app.componentDidMount) app.componentDidMount();
+</script>
+</body>
+</html>
